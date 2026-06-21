@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #8B5CF6;
+  --color-secondary: #000000;
+  --color-accent: #F43F5E;
+  --color-background: #050505;
+  --color-surface: #E2E8F0;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #A1A1AA;
+  --color-border: #27272A;
+
+  --font-sans: Inter, system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, monospace;
+
+  --radius-card: 24px;
+  --radius-control: 24px;
+  --radius-pill: 9999px;
+
+  --spacing-base: 8px;
+  --spacing-gap: 16px;
+  --spacing-card-padding: 24px;
+  --spacing-section-padding: 80px;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-mono);
+}
