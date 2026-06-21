@@ -1,4 +1,5 @@
 import sharp from "sharp";
+import { getBrandKit } from "./brand-kit";
 
 export interface GenerateImageParams {
   hook: string;
@@ -6,15 +7,20 @@ export interface GenerateImageParams {
   caption?: string;
 }
 
-const COLORS = {
-  primary: "#8B5CF6",
-  accent: "#F43F5E",
-  background: "#050505",
-  surface: "#E2E8F0",
-  "text-primary": "#FFFFFF",
-  "text-secondary": "#A1A1AA",
-  border: "#27272A",
-};
+function getColors() {
+  const kit = getBrandKit();
+  return {
+    primary: kit.primaryColor,
+    accent: kit.accentColor,
+    background: "#050505",
+    surface: "#E2E8F0",
+    "text-primary": "#FFFFFF",
+    "text-secondary": "#A1A1AA",
+    border: "#27272A",
+    brandName: kit.brandName,
+    logoPath: kit.logoPath,
+  };
+}
 
 const PLATFORM_LABELS: Record<string, string> = {
   linkedin: "LINKEDIN",

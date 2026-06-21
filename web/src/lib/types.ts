@@ -23,3 +23,13 @@ export interface OllamaConfig {
   baseUrl: string;
   model: string;
 }
+
+export interface BrandKit {
+  primaryColor: string;
+  accentColor: string;
+  fontDisplay: string;
+  fontBody: string;
+  logoPath: string | null;
+  brandName: string;
+  updatedAt: string;
+}
